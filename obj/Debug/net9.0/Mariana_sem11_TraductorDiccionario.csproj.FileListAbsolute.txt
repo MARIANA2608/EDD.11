@@ -1,0 +1,14 @@
+C:\Users\Leodd\Mariana_sem11_TraductorDiccionario\bin\Debug\net9.0\Mariana_sem11_TraductorDiccionario.exe
+C:\Users\Leodd\Mariana_sem11_TraductorDiccionario\bin\Debug\net9.0\Mariana_sem11_TraductorDiccionario.deps.json
+C:\Users\Leodd\Mariana_sem11_TraductorDiccionario\bin\Debug\net9.0\Mariana_sem11_TraductorDiccionario.runtimeconfig.json
+C:\Users\Leodd\Mariana_sem11_TraductorDiccionario\bin\Debug\net9.0\Mariana_sem11_TraductorDiccionario.dll
+C:\Users\Leodd\Mariana_sem11_TraductorDiccionario\bin\Debug\net9.0\Mariana_sem11_TraductorDiccionario.pdb
+C:\Users\Leodd\Mariana_sem11_TraductorDiccionario\obj\Debug\net9.0\Mariana_sem11_TraductorDiccionario.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Leodd\Mariana_sem11_TraductorDiccionario\obj\Debug\net9.0\Mariana_sem11_TraductorDiccionario.AssemblyInfoInputs.cache
+C:\Users\Leodd\Mariana_sem11_TraductorDiccionario\obj\Debug\net9.0\Mariana_sem11_TraductorDiccionario.AssemblyInfo.cs
+C:\Users\Leodd\Mariana_sem11_TraductorDiccionario\obj\Debug\net9.0\Mariana_sem11_TraductorDiccionario.csproj.CoreCompileInputs.cache
+C:\Users\Leodd\Mariana_sem11_TraductorDiccionario\obj\Debug\net9.0\Mariana_sem11_TraductorDiccionario.dll
+C:\Users\Leodd\Mariana_sem11_TraductorDiccionario\obj\Debug\net9.0\refint\Mariana_sem11_TraductorDiccionario.dll
+C:\Users\Leodd\Mariana_sem11_TraductorDiccionario\obj\Debug\net9.0\Mariana_sem11_TraductorDiccionario.pdb
+C:\Users\Leodd\Mariana_sem11_TraductorDiccionario\obj\Debug\net9.0\Mariana_sem11_TraductorDiccionario.genruntimeconfig.cache
+C:\Users\Leodd\Mariana_sem11_TraductorDiccionario\obj\Debug\net9.0\ref\Mariana_sem11_TraductorDiccionario.dll
